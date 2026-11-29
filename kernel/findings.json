@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-11-27",
+    "utc_day": "2026-11-29",
     "method": "kernel-v1",
-    "source_commit": "8bb60ff229d8afc741a51dd7e972718f1efbe7a1",
+    "source_commit": "272f43766fe79a3bb465a00c0c5334107a9d4585",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-11-20T22:40:00+00:00",
-      "last_utc": "2026-11-27T21:10:00+00:00",
+      "first_utc": "2026-11-22T08:50:00+00:00",
+      "last_utc": "2026-11-29T07:20:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "cdec6ae52ff3f4af273d406dfe7690b9b525f682bde6647d4dfb62493ec9ba08",
+      "dataset_sha256": "6ec55b015f95be44ccc96772478eb57cfc1cf3289f240cf8fe7c9133a9b945f4",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "bb_long",
         "regime": "down",
         "training": {
-          "n": 29,
-          "mean_net_R": -0.0476,
-          "profit_factor": 0.922
+          "n": 24,
+          "mean_net_R": -0.0168,
+          "profit_factor": 0.971
         },
         "holdout": {
-          "n": 12,
-          "mean_net_R": -0.4505,
-          "profit_factor": 0.442
+          "n": 23,
+          "mean_net_R": -0.7111,
+          "profit_factor": 0.282
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "9ed220a3e3aa11521c8f3c566357e030233ce93ae82da8183baf6c5ce8d96953"
+    "result_sha256": "3797881f951c5671fe7f6a6baf7e6647e950391be89b18fdac7bb5007662f9da"
   }
 }
