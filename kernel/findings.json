@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-11-29",
     "method": "kernel-v1",
-    "source_commit": "272f43766fe79a3bb465a00c0c5334107a9d4585",
+    "source_commit": "28f2975b640797d0fe938addb8c7ac8e36f66e1a",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-11-22T08:50:00+00:00",
-      "last_utc": "2026-11-29T07:20:00+00:00",
+      "first_utc": "2026-11-22T21:55:00+00:00",
+      "last_utc": "2026-11-29T20:25:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "6ec55b015f95be44ccc96772478eb57cfc1cf3289f240cf8fe7c9133a9b945f4",
+      "dataset_sha256": "46389757d45f163e37f173437561194a28f6589447f95439c53c71e6da96ca5e",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -73,17 +73,17 @@
       },
       "round_trip_cost_assumption_bps": 12,
       "selected_on_training_only": {
-        "strategy": "bb_long",
-        "regime": "down",
+        "strategy": "bb_short",
+        "regime": "highvol",
         "training": {
-          "n": 24,
-          "mean_net_R": -0.0168,
-          "profit_factor": 0.971
+          "n": 23,
+          "mean_net_R": -0.0803,
+          "profit_factor": 0.876
         },
         "holdout": {
-          "n": 23,
-          "mean_net_R": -0.7111,
-          "profit_factor": 0.282
+          "n": 4,
+          "mean_net_R": -0.5085,
+          "profit_factor": 0.248
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "3797881f951c5671fe7f6a6baf7e6647e950391be89b18fdac7bb5007662f9da"
+    "result_sha256": "3755652430a9741e7739a7768018e926673c542e9fd54dc1bcbdcec14e4bdfd2"
   }
 }
