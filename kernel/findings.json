@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-01",
+    "utc_day": "2026-12-03",
     "method": "kernel-v1",
-    "source_commit": "f1b143e272e70502a8555490625d77197c85bba9",
+    "source_commit": "d3378c375a954dec64ab3f64fd47ca56cc1cf994",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-11-24T03:25:00+00:00",
-      "last_utc": "2026-12-01T01:55:00+00:00",
+      "first_utc": "2026-11-26T08:45:00+00:00",
+      "last_utc": "2026-12-03T07:15:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "6a7cc24a132b8c6404cbcafc2bfb321f1fd2391bb75ce3f491162204529be731",
+      "dataset_sha256": "2c003c8fe27518cd88cd211b0455d2ca0d7a593499e63065cbc620671a6925a0",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -73,17 +73,17 @@
       },
       "round_trip_cost_assumption_bps": 12,
       "selected_on_training_only": {
-        "strategy": "bb_long",
+        "strategy": "breakout_short",
         "regime": "highvol",
         "training": {
-          "n": 32,
-          "mean_net_R": -0.1649,
-          "profit_factor": 0.759
+          "n": 24,
+          "mean_net_R": -0.2657,
+          "profit_factor": 0.655
         },
         "holdout": {
-          "n": 18,
-          "mean_net_R": -0.5759,
-          "profit_factor": 0.389
+          "n": 17,
+          "mean_net_R": -0.1635,
+          "profit_factor": 0.76
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "3737f234060c142d5ee58477193a86f9740684dd6943cc186e2bb61a565ad4a4"
+    "result_sha256": "9b805b4590d46622886abb7a7ed88f02db63694a4b834396b4be9b1673823bc9"
   }
 }
