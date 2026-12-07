@@ -3,10 +3,10 @@
 Latest changed result per topic; no model-weight learning.
 Full measurements and reproducibility metadata: `findings.json`.
 
-## income — 2026-12-05
-Method: kernel-v1; source: `14186a70f237f66536ebb67b9f2ec762ff5a5973`.
+## income — 2026-12-07
+Method: kernel-v1; source: `458964b25e69a3d9f83a44b3211b9dd044d9b0ea`.
 Training-selected candidate and holdout diagnostics recorded; NOT profitability evidence.
-Data: 2026-11-28T21:50:00+00:00 to 2026-12-05T20:20:00+00:00, 1999 candles.
+Data: 2026-11-30T09:35:00+00:00 to 2026-12-07T08:05:00+00:00, 1999 candles.
 Limitations: Small holdout; not evidence of profitability; Selection bias remains in training; No funding/gap fills/market impact; R diagnostics, not portfolio return; No model training or self-improving agent; this is a bounded software/data test; No raw snapshot retained; provider revisions can prevent exact reproduction; Repeated daily holdouts overlap; these are not independent confirmations
 Next method (proposal, not automatically adopted): Freeze hypotheses, add independent windows and cost sensitivity before claims
 Product hypothesis (no guaranteed income): Reproducible backtest data-quality report/tool; no signals or trade service
