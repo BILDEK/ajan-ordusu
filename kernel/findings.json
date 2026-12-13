@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-11",
+    "utc_day": "2026-12-13",
     "method": "kernel-v1",
-    "source_commit": "246ba2b319d0421330e2fd125401a9ae8ae428ac",
+    "source_commit": "9bc3a1fc55b91d5e33aa790827df6458ecb16597",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-04T16:30:00+00:00",
-      "last_utc": "2026-12-11T15:00:00+00:00",
+      "first_utc": "2026-12-06T05:50:00+00:00",
+      "last_utc": "2026-12-13T04:20:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "23a56b8306edb1bd70f9d96198613535ddccb5f03068ae7227bcc6329c1da7da",
+      "dataset_sha256": "d1b11f3f00f9a8a981ca75caac6b3085407fc31057d5567e464036d4702e1798",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -73,17 +73,17 @@
       },
       "round_trip_cost_assumption_bps": 12,
       "selected_on_training_only": {
-        "strategy": "breakout_short",
-        "regime": "down",
+        "strategy": "bb_short",
+        "regime": "lowvol",
         "training": {
-          "n": 22,
-          "mean_net_R": 0.0667,
-          "profit_factor": 1.124
+          "n": 20,
+          "mean_net_R": 0.0773,
+          "profit_factor": 1.137
         },
         "holdout": {
-          "n": 14,
-          "mean_net_R": -0.1696,
-          "profit_factor": 0.761
+          "n": 23,
+          "mean_net_R": -1.07,
+          "profit_factor": 0.17
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "348dc77aa2cfbc6ab87b3b0cc28f7a77322fa27407eb603a525524cf7352cb99"
+    "result_sha256": "7b5f12abd2d4433c810e6f3deed92d4b88fcc35920011d0febc1b2a5515f23ad"
   }
 }
