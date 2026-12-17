@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-17",
     "method": "kernel-v1",
-    "source_commit": "8c678a67e38d3a72f6b232d0896edd44628edaa2",
+    "source_commit": "1f2055b889476a701f84ac5039de5cb8f402a977",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-10T14:25:00+00:00",
-      "last_utc": "2026-12-17T12:55:00+00:00",
+      "first_utc": "2026-12-10T23:30:00+00:00",
+      "last_utc": "2026-12-17T22:00:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "a9427f98688407ce892a5b9c9b2f5ea190d9e83e22f64a0b6fd3a18c7e2af0d0",
+      "dataset_sha256": "67d362ffadbe4e801828a670a779b252c75c9fb0b8b31508bc7331626b2e81ce",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "highvol",
         "training": {
-          "n": 34,
-          "mean_net_R": -0.1714,
-          "profit_factor": 0.752
+          "n": 30,
+          "mean_net_R": -0.1603,
+          "profit_factor": 0.767
         },
         "holdout": {
-          "n": 16,
-          "mean_net_R": 0.2017,
-          "profit_factor": 1.4
+          "n": 14,
+          "mean_net_R": 0.2358,
+          "profit_factor": 1.49
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "98092a3e1ed65a824b68b68f824720668e86e7be1a55f202df7e020749095bb5"
+    "result_sha256": "dfcf6b9bfad0f55490a7727b13fadf912813f6c9a784f77353f7eef4ffd078d8"
   }
 }
