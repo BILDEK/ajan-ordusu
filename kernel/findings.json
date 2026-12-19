@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-19",
     "method": "kernel-v1",
-    "source_commit": "0a0eeb4b80be1978836970a3d37de9e38c91be1e",
+    "source_commit": "1fc554c886d33015e07dcb67747defe9b09ee8a6",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-12T18:25:00+00:00",
-      "last_utc": "2026-12-19T16:55:00+00:00",
+      "first_utc": "2026-12-12T22:40:00+00:00",
+      "last_utc": "2026-12-19T21:10:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "6592e6ae418920832773c6250cc8c74510963ac02353b3a4f5ccc183ad48aba3",
+      "dataset_sha256": "90e5c729f43b5eed9f4c87a1bd306acb7d317fa5b7f03ca1e70e09ebefb0ae6f",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "lowvol",
         "training": {
-          "n": 22,
-          "mean_net_R": 0.0177,
-          "profit_factor": 1.03
+          "n": 21,
+          "mean_net_R": 0.2314,
+          "profit_factor": 1.509
         },
         "holdout": {
-          "n": 5,
-          "mean_net_R": 0.487,
-          "profit_factor": 2.623
+          "n": 8,
+          "mean_net_R": 0.3659,
+          "profit_factor": 1.995
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "3610c7fe34b442a7e327b9ebaa02f217deba87d2ad4be335ee8b8a2553275279"
+    "result_sha256": "8703a73eb95556b26cd48ac7f4a9d0e6378a4f354a9e9d2d6b1486903dd93caa"
   }
 }
