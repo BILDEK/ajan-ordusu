@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-19",
     "method": "kernel-v1",
-    "source_commit": "8cbcafe74c414de25cb3ce96303c840906054a78",
+    "source_commit": "2af80e0bbeb6bfa16b4b72ea1ea3b8feb6937471",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-12T06:35:00+00:00",
-      "last_utc": "2026-12-19T05:05:00+00:00",
+      "first_utc": "2026-12-12T13:30:00+00:00",
+      "last_utc": "2026-12-19T12:00:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "96f0448c6c852066e531981cee77a738ada71966392266791acebb97b9c0bee3",
+      "dataset_sha256": "5818662ffe174571f258ade760c82cd084c47e90fd7a99ac42f4b4304853c404",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,9 +76,9 @@
         "strategy": "breakout_short",
         "regime": "lowvol",
         "training": {
-          "n": 26,
-          "mean_net_R": -0.2674,
-          "profit_factor": 0.652
+          "n": 22,
+          "mean_net_R": -0.1065,
+          "profit_factor": 0.84
         },
         "holdout": {
           "n": 5,
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "7196559352f248626ff86a6aa6351070ed0121bdc10144d5b648a24ab13db498"
+    "result_sha256": "a5e9614a9f3cbc9e9e60253083961d1b514ca8f1bdc9cac9a50ecdcdfba5bd33"
   }
 }
