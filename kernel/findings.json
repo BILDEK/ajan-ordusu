@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-19",
+    "utc_day": "2026-12-21",
     "method": "kernel-v1",
-    "source_commit": "1fc554c886d33015e07dcb67747defe9b09ee8a6",
+    "source_commit": "dc812ef180468447f375cf7203ecfdc6d64c3982",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-12T22:40:00+00:00",
-      "last_utc": "2026-12-19T21:10:00+00:00",
+      "first_utc": "2026-12-14T07:05:00+00:00",
+      "last_utc": "2026-12-21T05:35:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "90e5c729f43b5eed9f4c87a1bd306acb7d317fa5b7f03ca1e70e09ebefb0ae6f",
+      "dataset_sha256": "4864d22423382840dc6ecb2a9a65c06061f8bb2fab869743051459f2eb3c9a4b",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "lowvol",
         "training": {
-          "n": 21,
-          "mean_net_R": 0.2314,
-          "profit_factor": 1.509
+          "n": 22,
+          "mean_net_R": 0.2383,
+          "profit_factor": 1.521
         },
         "holdout": {
-          "n": 8,
-          "mean_net_R": 0.3659,
-          "profit_factor": 1.995
+          "n": 10,
+          "mean_net_R": -0.2681,
+          "profit_factor": 0.636
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "8703a73eb95556b26cd48ac7f4a9d0e6378a4f354a9e9d2d6b1486903dd93caa"
+    "result_sha256": "3dadf319620a96b4982b7f43d9f1310576bd1a679fb1f51e05832db2edddae9c"
   }
 }
