@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-23",
     "method": "kernel-v1",
-    "source_commit": "82b4294b543cf5ca8b294bd4c607d14b83a13c5b",
+    "source_commit": "fb36c4d405e6971a86a44720c54e9ad1a04c9f34",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-16T15:10:00+00:00",
-      "last_utc": "2026-12-23T13:40:00+00:00",
+      "first_utc": "2026-12-17T00:20:00+00:00",
+      "last_utc": "2026-12-23T22:50:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "a65983fa8b4323cc307bf3306e4f0fbc353ad3dd9160e1b1701ccbd4dee105e4",
+      "dataset_sha256": "762ce0acfebc8863d70d8fdd4c61ca3a44fc4c5f7ada2df74a6701e84f840045",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "ALL",
         "training": {
-          "n": 34,
-          "mean_net_R": 0.0382,
-          "profit_factor": 1.066
+          "n": 38,
+          "mean_net_R": -0.1221,
+          "profit_factor": 0.818
         },
         "holdout": {
-          "n": 16,
-          "mean_net_R": -0.1373,
-          "profit_factor": 0.806
+          "n": 14,
+          "mean_net_R": 0.431,
+          "profit_factor": 2.142
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "5bc383ec743ef93cf2e89a0ffeb44ee8adb63fe86c2502c408d0748dd4534f7a"
+    "result_sha256": "7b5bb1140c458959d1c3b395f995c3866a22545b9f6e510e50e9bfadab9efadd"
   }
 }
