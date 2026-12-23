@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-23",
     "method": "kernel-v1",
-    "source_commit": "7e5e1bd489721d02baf4d402b409f0c8f99308a6",
+    "source_commit": "82b4294b543cf5ca8b294bd4c607d14b83a13c5b",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-16T07:25:00+00:00",
-      "last_utc": "2026-12-23T05:55:00+00:00",
+      "first_utc": "2026-12-16T15:10:00+00:00",
+      "last_utc": "2026-12-23T13:40:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "2646777fbd73afe3b4472c961a81bbfe714d676184f1748e5d60459e388b997b",
+      "dataset_sha256": "a65983fa8b4323cc307bf3306e4f0fbc353ad3dd9160e1b1701ccbd4dee105e4",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "ALL",
         "training": {
-          "n": 36,
-          "mean_net_R": 0.1185,
-          "profit_factor": 1.22
+          "n": 34,
+          "mean_net_R": 0.0382,
+          "profit_factor": 1.066
         },
         "holdout": {
-          "n": 19,
-          "mean_net_R": -0.0822,
-          "profit_factor": 0.877
+          "n": 16,
+          "mean_net_R": -0.1373,
+          "profit_factor": 0.806
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "6d65b38debb49f544f2e8bfcc8bf6408f1caa4c8222ee3cd05a128ac824c4f99"
+    "result_sha256": "5bc383ec743ef93cf2e89a0ffeb44ee8adb63fe86c2502c408d0748dd4534f7a"
   }
 }
