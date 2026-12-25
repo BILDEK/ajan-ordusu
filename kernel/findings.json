@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-23",
+    "utc_day": "2026-12-25",
     "method": "kernel-v1",
-    "source_commit": "fb36c4d405e6971a86a44720c54e9ad1a04c9f34",
+    "source_commit": "d108d18d33c57db1df577add01dab5808ebdb4c3",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-17T00:20:00+00:00",
-      "last_utc": "2026-12-23T22:50:00+00:00",
+      "first_utc": "2026-12-18T07:20:00+00:00",
+      "last_utc": "2026-12-25T05:50:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "762ce0acfebc8863d70d8fdd4c61ca3a44fc4c5f7ada2df74a6701e84f840045",
+      "dataset_sha256": "35bb7cde46dd4381c703dd9a842ebf1351d593f6f51b0516ab188248bd707160",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "ALL",
         "training": {
-          "n": 38,
-          "mean_net_R": -0.1221,
-          "profit_factor": 0.818
+          "n": 37,
+          "mean_net_R": -0.144,
+          "profit_factor": 0.791
         },
         "holdout": {
-          "n": 14,
-          "mean_net_R": 0.431,
-          "profit_factor": 2.142
+          "n": 10,
+          "mean_net_R": -0.1468,
+          "profit_factor": 0.8
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "7b5bb1140c458959d1c3b395f995c3866a22545b9f6e510e50e9bfadab9efadd"
+    "result_sha256": "50c77f64b8d2f16e619b4ae891e15883613e36c5270c78f584155f791956d43f"
   }
 }
