@@ -48,7 +48,7 @@
     "topic": "income",
     "utc_day": "2026-12-25",
     "method": "kernel-v1",
-    "source_commit": "d108d18d33c57db1df577add01dab5808ebdb4c3",
+    "source_commit": "ac289165e8351bd7ff12a970e74af87f204c6b1c",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-18T07:20:00+00:00",
-      "last_utc": "2026-12-25T05:50:00+00:00",
+      "first_utc": "2026-12-18T15:10:00+00:00",
+      "last_utc": "2026-12-25T13:40:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "35bb7cde46dd4381c703dd9a842ebf1351d593f6f51b0516ab188248bd707160",
+      "dataset_sha256": "d9a4cc873e2527a39f7c45e737fb78489ac373aa70190160926a2eac3e216790",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -76,14 +76,14 @@
         "strategy": "breakout_short",
         "regime": "ALL",
         "training": {
-          "n": 37,
-          "mean_net_R": -0.144,
-          "profit_factor": 0.791
+          "n": 35,
+          "mean_net_R": -0.2088,
+          "profit_factor": 0.714
         },
         "holdout": {
-          "n": 10,
-          "mean_net_R": -0.1468,
-          "profit_factor": 0.8
+          "n": 11,
+          "mean_net_R": -0.2772,
+          "profit_factor": 0.658
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "50c77f64b8d2f16e619b4ae891e15883613e36c5270c78f584155f791956d43f"
+    "result_sha256": "ea7a9ddbb46c3fe00a6bd4aee2c248a8d1804467ee1535a9db0197aff17dcc77"
   }
 }
