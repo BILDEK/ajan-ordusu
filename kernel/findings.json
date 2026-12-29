@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-27",
+    "utc_day": "2026-12-29",
     "method": "kernel-v1",
-    "source_commit": "1727abc6102ebda32206c5f08024d84638e7660e",
+    "source_commit": "28bd0f1b94f48b51533a59c6f1f7cf24881ed5a3",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-20T23:40:00+00:00",
-      "last_utc": "2026-12-27T22:10:00+00:00",
+      "first_utc": "2026-12-22T08:30:00+00:00",
+      "last_utc": "2026-12-29T07:00:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "b42c8865a11f44fe9f0a66c6f1b0dca9e1234080166313c71f03920b558c6b52",
+      "dataset_sha256": "0056db75a95893f0dc9079b1528bde2a111ed18998696ab5a75739ea46cdb95d",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -77,13 +77,13 @@
         "regime": "highvol",
         "training": {
           "n": 21,
-          "mean_net_R": 0.2172,
-          "profit_factor": 1.43
+          "mean_net_R": 0.1749,
+          "profit_factor": 1.34
         },
         "holdout": {
-          "n": 4,
-          "mean_net_R": 0.3337,
-          "profit_factor": 1.978
+          "n": 9,
+          "mean_net_R": -0.5914,
+          "profit_factor": 0.376
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "895ed95b969218bb50dd75a882031d8604f5b766ab5603d468ca2ab4645733dc"
+    "result_sha256": "13cb98f8ca61868baf255d5a6130b8e78c85cbc6a46b46f59bc3e4f5f3398a8f"
   }
 }
