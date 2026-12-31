@@ -46,9 +46,9 @@
   },
   "income": {
     "topic": "income",
-    "utc_day": "2026-12-29",
+    "utc_day": "2026-12-31",
     "method": "kernel-v1",
-    "source_commit": "b68490e4165385541b8013bf8180aa2ab36e5b8c",
+    "source_commit": "d07e89eb8461d7f27f5f7bab57ef3be447601eae",
     "sources": [
       "https://www.okx.com/docs-v5/en/#rest-api-market-data-get-history-candlesticks",
       "https://doi.org/10.1090/noti1105"
@@ -57,11 +57,11 @@
       "instrument": "ETH-USDT-SWAP",
       "bar": "5m",
       "candles": 1999,
-      "first_utc": "2026-12-22T21:20:00+00:00",
-      "last_utc": "2026-12-29T19:50:00+00:00",
+      "first_utc": "2026-12-24T07:45:00+00:00",
+      "last_utc": "2026-12-31T06:15:00+00:00",
       "training_candles": 1399,
       "holdout_candles": 600,
-      "dataset_sha256": "0e8ff9765833e259f319db245cb6a3325a8b5ac782970dcf2751c7f72c90a5b4",
+      "dataset_sha256": "36b9df4bf15991ce0a2d53c8bc9f16bb41e48dba02cd8df6b6e7065ebeb7cd98",
       "data_source": "https://www.okx.com/api/v5/market/history-candles",
       "reproduce": "ETH-USDT-SWAP/5m, stated UTC interval; canonical normalized candles JSON hash",
       "parameters": {
@@ -74,16 +74,16 @@
       "round_trip_cost_assumption_bps": 12,
       "selected_on_training_only": {
         "strategy": "breakout_short",
-        "regime": "ALL",
+        "regime": "highvol",
         "training": {
-          "n": 27,
-          "mean_net_R": -0.0979,
-          "profit_factor": 0.853
+          "n": 21,
+          "mean_net_R": 0.0079,
+          "profit_factor": 1.013
         },
         "holdout": {
-          "n": 25,
-          "mean_net_R": -0.437,
-          "profit_factor": 0.473
+          "n": 10,
+          "mean_net_R": -0.699,
+          "profit_factor": 0.304
         }
       },
       "caveats": [
@@ -98,6 +98,6 @@
       "next_method": "Freeze hypotheses, add independent windows and cost sensitivity before claims",
       "product_hypothesis": "Reproducible backtest data-quality report/tool; no signals or trade service"
     },
-    "result_sha256": "c99c18f81a53ebd310841498f97b7046d6c777c8f653a52559e2fa961b978a49"
+    "result_sha256": "83a68e5ffce8c6751afdbaf808bd19a5fd0d107b9f2e44982cf1d5556725ae37"
   }
 }
